@@ -3,8 +3,7 @@
 
 def somar(a: float, b: float) -> float:
     """Retorna a soma de a e b."""
-    # TODO: implemente a soma
-    raise NotImplementedError
+    return a + b
 
 
 def subtrair(a: float, b: float) -> float:
