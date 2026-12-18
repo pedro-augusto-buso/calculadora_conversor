@@ -8,14 +8,12 @@ def somar(a: float, b: float) -> float:
 
 def subtrair(a: float, b: float) -> float:
     """Retorna a - b."""
-    # TODO: implemente a subtração
-    raise NotImplementedError
+    return a - b
 
 
 def multiplicar(a: float, b: float) -> float:
     """Retorna o produto de a e b."""
-    # TODO: implemente a multiplicação
-    raise NotImplementedError
+    return a * b
 
 
 def dividir(a: float, b: float) -> float:
@@ -23,11 +21,11 @@ def dividir(a: float, b: float) -> float:
 
     Levanta ZeroDivisionError com uma mensagem clara se b for zero.
     """
-    # TODO: trate a divisão por zero e implemente a divisão
-    raise NotImplementedError
+    if b == 0:
+        raise ZeroDivisionError("O divisor não pode ser zero.")
+    return a / b
 
 
 def potencia(base: float, expoente: float) -> float:
     """Retorna base elevada ao expoente."""
-    # TODO: implemente a potência
-    raise NotImplementedError
+    return base ** expoente
